@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=24&pause=1000&color=3ECF8E&center=true&vCenter=true&width=800&lines=Full+Stack+Developer;MERN+Stack+Specialist;Building+Web+Products;" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=24&pause=1000&color=3ECF8E&center=true&vCenter=true&width=800&lines=Full+Stack+Developer;MERN+Stack+Specialist;Building+Web+Products;Products+Enthusiastic" />
 </p>
 
 <p align="center">
